@@ -1,0 +1,26 @@
+{
+  "name": "ascii-reveal",
+  "version": "0.1.0",
+  "description": "image that starts as ascii characters and resolves into the photo, canvas-only react component",
+  "license": "MIT",
+  "author": "1styeqq",
+  "type": "module",
+  "main": "src/index.js",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1styeqq/ascii-reveal.git"
+  },
+  "keywords": [
+    "react",
+    "gsap",
+    "animation"
+  ],
+  "peerDependencies": {
+    "react": ">=18"
+  }
+}
